@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 16:40:51 +08:00",
+ "updated": "2026-12-13 00:04:06 +08:00",
  "sentinel": {
   "source_url": "https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261210_1843521.html",
   "year": 2026,
@@ -327,15 +327,29 @@
  "cities": {
   "chongqing": {
    "name": "重庆",
-   "source_url": "https://www.cqcdc.org/index.php?a=shows&catid=209&id=4254",
+   "source_url": "https://www.cqcdc.org/index.php?a=shows&catid=209&id=4266",
    "year": 2026,
-   "week": 48,
-   "published": "2026-12-04",
-   "date_range": "11月23日-11月29日",
+   "week": 49,
+   "published": "2026-12-11",
+   "date_range": "11月30日-12月6日",
    "outpatient_top": [
     {
      "name": "流感病毒",
-     "pct": 32.0
+     "pct": 28.0
+    },
+    {
+     "name": "人偏肺病毒",
+     "pct": 12.0
+    },
+    {
+     "name": "鼻病毒",
+     "pct": 6.0
+    }
+   ],
+   "inpatient_top": [
+    {
+     "name": "流感病毒",
+     "pct": 14.0
     },
     {
      "name": "鼻病毒",
@@ -343,28 +357,10 @@
     },
     {
      "name": "人偏肺病毒",
-     "pct": 8.0
+     "pct": 9.0
     }
    ],
-   "inpatient_top": [
-    {
-     "name": "流感病毒",
-     "pct": 13.0
-    },
-    {
-     "name": "鼻病毒",
-     "pct": 8.0
-    },
-    {
-     "name": "人偏肺病毒",
-     "pct": 4.0
-    },
-    {
-     "name": "呼吸道合胞病毒",
-     "pct": 4.0
-    }
-   ],
-   "analysis": "本周哨点多病原监测结果提示，流感病毒是当前主要流行的急性呼吸道传染病病原体。为防范呼吸道传染病疫情，建议重点机构和场所做好健康监测，及时发现和处置聚集性疫情。",
+   "analysis": "本周哨点多病原监测结果提示，我市呈现多种呼吸道病原体共同循环流行的态势，流感病毒、人偏肺病毒、鼻病毒为当前主要活跃病原体。为防范呼吸道传染病疫情，建议重点机构和场所做好健康监测，及时发现和处置聚集性疫情。",
    "stale": false
   },
   "shanghai": {
@@ -407,6 +403,6 @@
    "flu_deaths": 0,
    "stale": true
   },
-  "updated": "2026-12-11 16:43:43 +08:00"
+  "updated": "2026-12-13 00:07:05 +08:00"
  }
 }
